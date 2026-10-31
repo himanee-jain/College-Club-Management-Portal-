@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Panel - College Club Portal</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+    
+<section class="admin-container">
+
+    <!-- HEADER -->
+
+            <h1>Admin Panel</h1>
+
+            <p>
+                College Club Portal - Management
+            </p>
+
+            <a href="index.html" style="color:white;">
+                Back to Home
+            </a>
+</section>
+
+
+    <!-- USER APPROVAL -->
+   <section>
+    <div class="users-box">
+
+        <h2>Pending User Registrations</h2>
+
+        <p id="message">
+            Loading users...
+        </p>
+
+        <div id="usersList"></div>
+
+    </div>
+    </section>
+
+
+    <!-- CLUB MANAGEMENT -->
+  <section>
+            <h2>Add Club</h2>
+
+    <div class="users-box">
+
+
+        <form id="clubForm">
+<div>
+            <label>Club Name</label>
+
+            <input id="clubName" type="text" required>
+
+            <label>Description</label>
+
+            <textarea
+                id="clubDescription"
+                required
+            ></textarea>
+
+            <label>Coordinator</label>
+
+            <input id="coordinator" type="text" required>
+
+</div>
+            <button class="approve-btn" type="submit">Add Club</button>
+
+        </form>
+            </div>
+
+        </section>
+
+
+
+    <!-- EVENT MANAGEMENT -->
+<section>
+    <h2>Add Event</h2>
+
+    <div class="users-box">
+
+        
+        <form id="eventForm">
+
+            <label>Club</label>
+
+            <select id="clubSelect" required>
+
+                <option value="">
+                    Select club
+                </option>
+
+            </select>
+
+
+            <label>Event Name</label>
+
+            <input id="eventTitle" type="text" required>
+
+            <label>Date</label>
+
+            <input id="eventDate" type="date" required>
+
+            <label>Location</label>
+
+            <input id="location"  type="text" required>
+
+            <label>Description</label>
+
+            <textarea  id="eventDescription" required></textarea>
+
+
+            <button class="approve-btn" type="submit">
+                Add Event
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+
+    <!-- MANAGE CLUBS -->
+<section>
+    <div class="users-box">
+
+        <h2>Manage Clubs</h2>
+
+        <div id="manageClubs"></div>
+
+    </div>
+</section>
+
+    <!-- MANAGE EVENTS -->
+<section>
+    <div class="users-box">
+
+        <h2>Manage Events</h2>
+
+        <div id="manageEvents"></div>
+
+    </div>
+</section>
+
+
+    <!-- REGISTRATIONS -->
+<section>
+    <div class="users-box">
+
+        <h2>Event Registrations</h2>
+
+        <div id="registrationList"></div>
+
+    </div>
+
+</div>
+</section>
+
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

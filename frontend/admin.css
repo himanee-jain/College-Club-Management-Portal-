@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #598392;
+    overflow-x: hidden;
+}
+
+/* Links */
+section a {
+    text-decoration: none;
+    margin-top: 3px;
+    padding: 0;
+    text-align: left;
+}
+
+/* All sections */
+section {
+    width: 100%;
+    margin: 5px 3px 5px 3px;
+    border-radius: 5px;
+    border: 1px solid white;
+    padding: 15px;
+    background-color: #eff6e0;
+}
+
+/* Admin header */
+.admin-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 20px;
+    background-color: #01161e;
+    color: white;
+    text-align: center;
+    line-height: 25px;
+}
+
+/* Headings */
+h2 {
+    color: #124559;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Arrange content vertically */
+.users-box {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Club and event forms */
+#clubForm,
+#eventForm {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Club form's inner div */
+#clubForm > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+/* Form fields */
+#clubForm input,
+#clubForm textarea,
+#eventForm input,
+#eventForm textarea,
+#eventForm select {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+/* Buttons */
+.approve-btn {
+    align-self: flex-start;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.registration-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+    background: white;
+}
+
+.registration-table th,
+.registration-table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.registration-table th {
+    background-color: #263b5e;
+    color: white;
+}
+
+.registration-table tr:nth-child(even) {
+    background-color: #f3f6fa;
+}
+
+.registration-table button {
+    background-color: #d93636;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}

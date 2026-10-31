@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Club Portal</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>
+            <i class="fa-solid fa-graduation-cap"></i>
+            CampusClubs
+        </h2>
+
+        <div>
+            <a href="#clubs">Clubs</a>
+            <a href="#events">Events</a>
+            <a href="register.html" id="registerLink">Register</a>
+            <a href="login.html" id="loginLink">Login</a>
+            <button id="logoutButton" style="display:none;">
+                Logout
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <p>COLLEGE CLUB MANAGEMENT PORTAL</p>
+
+        <h1>
+            Discover.<br>
+            Participate.<br>
+            <i>Connect.</i>
+        </h1>
+
+        <p class="hero-text">
+            Explore clubs, discover events and become part of campus life.
+        </p>
+
+        <a class="button" href="#clubs">Explore Clubs</a>
+        <a class="button" href="#events">Explore Events</a>
+    </section>
+</header>
+
+<main>
+
+    <!-- CLUBS SECTION -->
+    <section id="clubs">
+        <p class="label">OUR COMMUNITY</p>
+        <h2 id="clubclg">College Clubs</h2>
+
+        <div id="clubList" class="grid">
+            <p>Loading clubs...</p>
+        </div>
+    </section>
+
+    <!-- EVENTS SECTION -->
+    <section id="events" class="light">
+        <p class="label">WHAT'S HAPPENING</p>
+        <h2>Upcoming Events</h2>
+
+        <div id="eventList" class="grid">
+            <p>Loading events...</p>
+        </div>
+    </section>
+
+    <!-- STUDENT EVENT REGISTRATION -->
+    <section id="register" style="display:none;">
+        <p class="label">GET INVOLVED</p>
+        <h2>Register for an Event</h2>
+
+        <form id="registrationForm">
+
+            <label for="eventSelect">Select Event</label>
+            <select id="eventSelect" required>
+                <option value="">Select event</option>
+            </select>
+
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" readonly required>
+
+            <label for="course">Course / Class</label>
+            <input type="text" id="course" required>
+
+            <button class="button" type="submit">
+                Register for Event
+            </button>
+
+        </form>
+
+        <p id="registrationMessage"></p>
+    </section>
+
+    <!-- STUDENT'S REGISTRATIONS -->
+    <section id="myRegistrations" style="display:none;">
+        <p class="label">YOUR ACTIVITIES</p>
+        <h2>My Registrations</h2>
+
+        <div id="myRegistrationList" class="grid"></div>
+
+        <p id="myRegistrationMessage"></p>
+    </section>
+
+    <!-- ADMIN SECTION -->
+    <section id="addContent" style="display:none;" class="light">
+        <p class="label">ADMIN PANEL</p>
+        <h2>Manage Clubs and Events</h2>
+
+        <!-- ADD CLUB FORM -->
+        <h3>Add New Club</h3>
+
+        <form id="addClubForm">
+
+            <label for="clubName">Club Name</label>
+            <input type="text" id="clubName" required>
+
+            <label for="clubDescription">Club Description</label>
+            <textarea id="clubDescription" rows="3"></textarea>
+
+            <button class="button" type="submit">
+                Add Club
+            </button>
+
+        </form>
+
+        <p id="clubMessage"></p>
+
+        <hr>
+
+        <!-- ADD EVENT FORM -->
+        <h3>Add New Event</h3>
+
+        <form id="addEventForm">
+
+            <label for="eventTitle">Event Title</label>
+            <input type="text" id="eventTitle" required>
+
+            <label for="eventDate">Event Date</label>
+            <input type="date" id="eventDate" required>
+
+            <label for="eventLocation">Event Location</label>
+            <input type="text" id="eventLocation" required>
+
+            <label for="eventDescription">Event Description</label>
+            <textarea id="eventDescription" rows="3"></textarea>
+
+            <label for="eventClub">Select Club</label>
+            <select id="eventClub" required>
+                <option value="">Select club</option>
+            </select>
+
+            <button class="button" type="submit">
+                Add Event
+            </button>
+
+        </form>
+
+        <p id="eventMessage"></p>
+    </section>
+
+</main>
+
+<footer>
+    <p>College Club Management Portal</p>
+</footer>
+
+<script>
+    // Show the logged-in student's email in the form.
+    document.addEventListener("DOMContentLoaded", function () {
+        const emailInput = document.getElementById("email");
+
+        if (emailInput) {
+            emailInput.value =
+                sessionStorage.getItem("userEmail") || "";
+        }
+    });
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
